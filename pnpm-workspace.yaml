@@ -1,0 +1,4 @@
+# Dependencies that ask to run an install script. pnpm fails the install until each one is decided.
+allowBuilds:
+  # Pulled in by Jest 30. Ships prebuilt binaries, so its fallback native build is not needed.
+  '@parcel/watcher': false

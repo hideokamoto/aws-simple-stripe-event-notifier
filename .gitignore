@@ -1,6 +1,7 @@
 *.js
 !jest.config.js
 !commitlint.config.js
+!eslint.config.js
 *.d.ts
 node_modules
 

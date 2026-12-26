@@ -14,7 +14,7 @@ test/
 .git
 .github
 .gitignore
-.eslintrc*
+eslint.config.js
 .prettierrc*
 .prettierignore
 tsconfig.json

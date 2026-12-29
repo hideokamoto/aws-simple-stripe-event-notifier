@@ -1,19 +1,19 @@
-import * as cdk from 'aws-cdk-lib';
+import { App, Stack } from 'aws-cdk-lib/core';
 import { Template } from 'aws-cdk-lib/assertions';
 import * as events from 'aws-cdk-lib/aws-events';
 import * as sns from 'aws-cdk-lib/aws-sns';
 import { StripeEventsToSns, StripeEventsToSnsProps } from '../src/index';
 
 describe('StripeEventsToSns', () => {
-  let app: cdk.App;
-  let stack: cdk.Stack;
+  let app: App;
+  let stack: Stack;
   let eventBus: events.EventBus;
   let topic: sns.Topic;
   let props: StripeEventsToSnsProps;
 
   beforeEach(() => {
-    app = new cdk.App();
-    stack = new cdk.Stack(app, 'TestStack');
+    app = new App();
+    stack = new Stack(app, 'TestStack');
     eventBus = new events.EventBus(stack, 'TestEventBus');
     topic = new sns.Topic(stack, 'TestTopic');
     props = {
